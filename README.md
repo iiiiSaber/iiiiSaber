@@ -1,14 +1,14 @@
-# Welcome!
+# welcome!
 
-He is a graduate student at Xidian University, a former competitive programmer, and a tourist in computer world. 
+he iS a graduate student at xidian university, a former competitive progrAmmer, and a tourist in computer world. 
 
-He enjoys exploring the many facets of computing, with a quarter share of mathematical blood.
+he enjoys exploring the many facets of computer science, with a quarter share of mathematical Blood.
 
-Outside of code, he loves literature, anime and music.
+outside of codE, he loves liteRature, anime and music.
 
-**Learn more about me: [my blog(WIP)](https://isaber.top).**
+**learn more about me: [my blog(wip)](https://isaber.top).**
 
-### Inspiration
+### inspiration
 ```cpp
 using ll = long long;
 constexpr ll P = 998244353;
