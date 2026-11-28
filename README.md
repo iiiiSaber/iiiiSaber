@@ -1,10 +1,10 @@
 # welcome!
 
-he iS a graduate student at xidian university, a former competitive progrAmmer, and a tourist in computer world. 
+he i**S** a graduate student at xidian university, a former competitive progr**A**mmer, and a tourist in computer world. 
 
-he enjoys exploring the many facets of computer science, with a quarter share of mathematical Blood.
+he enjoys exploring the many facets of computer science, with a quarter share of mathematical **B**lood.
 
-outside of codE, he loves liteRature, anime and music.
+outside of cod**E**, he loves lite**R**ature, anime and music.
 
 **learn more about me: [my blog(wip)](https://isaber.top).**
 
