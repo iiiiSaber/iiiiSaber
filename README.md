@@ -1,9 +1,10 @@
 # Welcome!
 
-He’s a master’s student at Xidian University,
-exploring AI agents, systems, and algorithms.
+He is a graduate student at Xidian University, a former competitive programmer, and a tourist in computer world. 
 
-Outside of code, he enjoys mathematics, literature, and anime.
+He enjoys exploring the many facets of computing, with a quarter share of mathematical blood.
+
+Outside of code, he loves literature, anime and music.
 
 **Learn more about me: [my blog(WIP)](https://isaber.top).**
 
